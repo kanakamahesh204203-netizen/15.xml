@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE book-part PUBLIC "-//DTD CUP-BITS Book InterchangeDTDv1.2//EN""https://dtd.cambridge.org/schemas/2021/09/CUP-BITS-book1.dtd"[]>
+<book part>
+    <title>Dogme et Rituel de la Haute Magie</title>
+    <part number="1">
+        <title>The Doctrine of Transcendental Magic</title>
+        <author>
+            <name>Eliphas Levi</name>
+            <real name>Alphonse Louis Constant</real name>
+        </author>
+        <translator>A. E. Waite</translator>
+        <publication>
+            <publisher>Rider &amp; Company</publisher>
+            <country>England</country>
+            <year>1896</year>
+        </publication>
+        <typeset>
+            <font_main>Bauer Bodoni</font_main>
+            <font_title>Waters Titling</font_title>
+        </typeset>
+    </part>
+<section>
+        <section_title>PART I</section_title>
+        <section_heading>THE DOCTRINE OF TRANSCENDENTAL MAGIC</section_heading>
+    </section>
+<titel>INTRODUCTION</titel>
+</book>
